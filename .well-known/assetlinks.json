@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nanparty.app",
+      "sha256_cert_fingerprints": [
+        "68:BD:D2:32:2C:B3:3B:90:05:AC:A2:78:BC:77:A7:BC:0F:83:79:5E:74:08:01:E5:51:E3:FB:B3:A3:FE:EA:92"
+      ]
+    }
+  }
+]
